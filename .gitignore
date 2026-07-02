@@ -1,0 +1,10 @@
+# Entornos locales y secretos
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Archivos de sistema
+.DS_Store
